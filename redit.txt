@@ -1,0 +1,7 @@
+Txn002,500,Credit
+Txn004,1500,Credit
+Txn006,1200,Credit
+Txn008,800,Credit
+Txn010,900,Credit
+Txn012,1100,Credit
+Txn014,1300,Credit
